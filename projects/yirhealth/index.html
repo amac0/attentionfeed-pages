@@ -3,7 +3,7 @@
 h1[data-astro-cid-ovxcmftc]{margin-bottom:var(--space-2)}.project-meta[data-astro-cid-ovxcmftc]{display:flex;align-items:center;gap:var(--space-4);margin-bottom:var(--space-5);font-size:var(--text-sm)}.status-live[data-astro-cid-ovxcmftc]{color:var(--color-status-live)}.status-wip[data-astro-cid-ovxcmftc]{color:var(--color-text-muted)}.external-link[data-astro-cid-ovxcmftc]{color:var(--color-primary);font-weight:700}.prose[data-astro-cid-ovxcmftc]{line-height:1.7}.prose[data-astro-cid-ovxcmftc] p,.prose[data-astro-cid-ovxcmftc] ul,.prose[data-astro-cid-ovxcmftc] ol{margin-bottom:var(--space-4)}.related-posts[data-astro-cid-ovxcmftc]{margin-top:var(--space-7);padding-top:var(--space-5);border-top:1px solid var(--color-border)}.related-posts[data-astro-cid-ovxcmftc] h2[data-astro-cid-ovxcmftc]{margin-bottom:var(--space-3)}
 </style></head> <body> <af-header base-url="/"> <a href="/" class="active" aria-current="page"> Projects </a><a href="/blog"> Blog </a><a href="/about"> About </a> </af-header>  <div class="page-layout" data-astro-cid-ovxcmftc> <main class="main-content" data-astro-cid-ovxcmftc> <article data-astro-cid-ovxcmftc> <h1 data-astro-cid-ovxcmftc>YIRHealth</h1> <div class="project-meta" data-astro-cid-ovxcmftc> <span class="status status-live" data-astro-cid-ovxcmftc>● live</span>  <a href="https://yirhealth.attentionfeed.com/" class="external-link" target="_blank" rel="noopener" data-astro-cid-ovxcmftc>
 Visit project →
-</a>  </div> <div class="prose" data-astro-cid-ovxcmftc> <p>If you’ve worn a Fitbit or Pixel Watch, or used Google Fit, you have years of health data in your Google account. YIRHealth, short for year in review health, turns it into a review of each year. Load the ZIP you get from Google Takeout and see your workouts, routines, sleep, and heart data in one page.</p>
+</a>  </div> <div class="prose" data-astro-cid-ovxcmftc> <p>If you’ve worn a Fitbit or Pixel Watch, used Google Fit, or worn an Oura ring or a Garmin watch, you have years of health data in your account. YIRHealth, short for year in review health, turns it into a review of each year. Load the ZIP you get from Google Takeout, Oura, or Garmin and see your workouts, routines, sleep, and heart data in one page.</p>
 <h2 id="what-it-does">What It Does</h2>
 <ul>
 <li><strong>Headline numbers</strong>: a quick summary of each year</li>
@@ -12,16 +12,21 @@ Visit project →
 <li><strong>Sleep</strong>: how you slept across the year</li>
 <li><strong>Heart and body</strong>: monthly trends such as resting heart rate, heart rate variability, and steps</li>
 </ul>
-<p>If you have both Google Health and Google Fit data, it combines them and removes duplicate workouts.</p>
+<p>If you have both Google Health and Google Fit data, it combines them and removes duplicate workouts. It reads one export at a time, so loading another replaces the first. Not every export has every kind of data.</p>
 <h2 id="wrapped">Wrapped</h2>
 <p>Each year also has a Wrapped: a tap-through story with one fact per card, such as your top activities, your longest run of active days, and your biggest day. You can save the summary card as an image.</p>
 <h2 id="privacy">Privacy</h2>
 <p>YIRHealth runs entirely in your browser. Your health data is never uploaded anywhere.</p>
 <h2 id="how-to-get-your-data">How to Get Your Data</h2>
 <ol>
-<li>Go to <a href="https://takeout.google.com/">Google Takeout</a></li>
-<li>Choose Fit and Google Health (whichever you have) and export them as a .zip</li>
-<li>Drop the .zip onto the page. A large export can take a minute to read.</li>
+<li>Ask for your data as a .zip. Oura and Garmin can take days to prepare it.
+<ul>
+<li><strong>Google</strong>: go to <a href="https://takeout.google.com/">Google Takeout</a>, choose Fit and Google Health (whichever you have), and export them</li>
+<li><strong>Oura</strong>: sign in to the <a href="https://membership.ouraring.com/">Membership Hub</a>, choose Export data, then Request your data</li>
+<li><strong>Garmin</strong>: sign in to <a href="https://www.garmin.com/account/datamanagement/">Garmin’s data management page</a>, choose Export Your Data, then Request Data Export</li>
+</ul>
+</li>
+<li>Drop the .zip onto the page, without unpacking it. A large export can take a minute to read.</li>
 </ol>
 <h2 id="feedback">Feedback</h2>
 <p>YIRHealth is a work in progress. If you have feedback, suggestions, or run into issues, send an email to <a href="mailto:attnfeed@gmail.com">attnfeed@gmail.com</a>.</p>
